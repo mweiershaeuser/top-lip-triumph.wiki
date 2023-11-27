@@ -1,3 +1,5 @@
+Welcome to the Top Lip Triumph Documentation!
+
 <details open="true">
   <summary><a href="https://github.com/mweiershaeuser/top-lip-triumph/wiki/Project-Management">Project Management</a></summary>
 
