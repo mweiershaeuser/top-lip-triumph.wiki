@@ -1,0 +1,1 @@
+Copyright © 2023 [Anastasiia Beginina](https://github.com/nastyabeggin), [Jose Canto](https://github.com/Anon2148), [Bárbara Lemos](https://github.com/barblemos), [Anatoly Novikov](https://github.com/ProudFaceOfSUiR), [Mihai-Iulian Paduretu](https://github.com/SirTangoGibus) & [Melvin Weiershäuser](https://github.com/mweiershaeuser)
