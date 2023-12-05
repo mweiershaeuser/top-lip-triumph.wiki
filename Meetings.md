@@ -1,1 +1,1 @@
-coming soon
+Weekly: Tuesdays, 11:00 am
