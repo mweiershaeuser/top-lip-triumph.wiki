@@ -1,4 +1,4 @@
-![Git Flow](img/project-management_git-flow_01.jpg)
+![Git Flow](imgs/project-management_git-flow_01.jpg)
 
 - The develop branch contains the current state of development.
 - Once a developer starts working on an issue, he:she creates a feature branch for that issue, branching off of the current state of the develop branch. The branch should be linked to the issue (which will be done automatically, if it is created through GitHub itself).

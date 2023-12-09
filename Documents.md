@@ -1,2 +1,2 @@
-- [Game Design Document](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Game-Design-Document)
-- [Art Bible](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Art-Bible)
+- [Game Design Document](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Game-Design-Document) [DOWNLOAD PDF](Game-Design-Document.pdf)
+- [Art Bible](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Art-Bible) [DOWNLOAD PDF](Art-Bible.pdf)

@@ -1,0 +1,13 @@
+{
+  "name": "top-lip-triumph_wiki",
+  "version": "1.0.0",
+  "author": "Melvin Weiershäuser",
+  "license": "MIT",
+  "scripts": {
+    "build:game-design-doc": "md-to-pdf --config-file doc-config.js Game-Design-Document.md",
+    "build:art-bible": "md-to-pdf --config-file doc-config.js Art-Bible.md"
+  },
+  "devDependencies": {
+    "md-to-pdf": "^5.2.4"
+  }
+}
