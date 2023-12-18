@@ -19,4 +19,5 @@ Welcome to the Top Lip Triumph Documentation!
 
   - [Game Design Document](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Game-Design-Document)
   - [Art Bible](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Art-Bible)
+  - [Plot Ideas](https://docs.google.com/document/d/1zllM-lqA0AolWkn7TgHxLPFnFkf-I7xZrKYkbDZPSsI/edit?usp=sharing)
 </details>
