@@ -1,1 +1,1 @@
-coming soon
+- [Plot Mechanic Summary](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Plot-Mechanic-Summary)
