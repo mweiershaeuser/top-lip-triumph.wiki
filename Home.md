@@ -11,7 +11,7 @@ Welcome to the Top Lip Triumph Documentation!
 <details open="true">
   <summary><a href="https://github.com/mweiershaeuser/top-lip-triumph/wiki/Architecture-Decisions">Architecture Decisions</a></summary>
 
-  - coming soon
+  - [Plot Mechanic Summary](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Plot-Mechanic-Summary)
 </details>
 
 <details open="true">
