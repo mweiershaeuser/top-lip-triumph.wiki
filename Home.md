@@ -14,4 +14,4 @@ Welcome to the Top Lip Triumph Documentation!
   - [Plot Mechanic Summary](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Plot-Mechanic-Summary)
 </details>
 
-- [Documents](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Documents)
+[Documents](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Documents)
