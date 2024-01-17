@@ -14,7 +14,7 @@ Anastasiia Beginina, Jose Canto, Bárbara Lemos, Anatoly Novikov, Mihai-Iulian P
 
 ## Concept
 
-"Top Lip Triumph: Mustache Maestro" is a whimsical adventure set in Mustachia. Stan Stache discovers a magical map leading to the Great Mustache Gala. His journey involves growing and creatively using his mustache to tackle challenges, with the goal of impressing Gala attendees. Encounter quirky characters, learn mustache-related skills, and showcase your mustache's artistic abilities at the Gala Castle for the ultimate triumph as the Mustache Maestro. It's a fun, creative, and lighthearted quest in a world where facial hair takes center stage.
+"Top Lip Triumph: Mustache Maestro" is an adventure set in Mustachia. Stan Stache discovers a magical map leading to the Great Mustache Gala. His journey involves collecting potions to grow and use his mustache to tackle challenges, with the goal to win the Mustache Gala. Encounter quirky characters, learn mustache-related skills, and showcase your mustache's artistic abilities at the Gala Castle for the ultimate triumph as the Mustache Maestro. It's a fun, creative, and lighthearted quest in a world where facial hair takes center stage.
 
 ## Genre
 
@@ -22,7 +22,7 @@ Platformer, 2D
 
 ## Style
 
-Creative 2D platformer game set in a magical world
+dark fantasy pixel art
 
 ## Target Audience
 Designed for casual gamers of all ages who enjoy playful and creative experiences. If you like fun and imaginative platformer games with a touch of humor, this game is for you.
@@ -33,86 +33,45 @@ In "Top Lip Triumph: Mustache Maestro," players begin their journey in the first
 
 ## Unique Selling Points (USP)
 
-1. **Mustache as a Dynamic Tool:**
-   - The game introduces a unique gameplay mechanic where the protagonist's mustache evolves and gains creative abilities, shaping the player's approach to challenges.
-
-2. **Lighthearted Storytelling:**
-   - "Top Lip Triumph: Mustache Maestro" offers a whimsical and humorous narrative that adds a playful layer to the gaming experience, making it distinct and enjoyable.
-
-3. Imaginative Mustache Artistry:
-   - The game encourages players to explore their creative side through mustache-related skills and challenges, providing a novel and entertaining twist to traditional platformers.
-
-4. Pixel Art Charm:
-   - With its pixel art style, the game captures a visually charming and cohesive aesthetic, contributing to a delightful and immersive gaming atmosphere.
-
-5. Seamless Progression and Respawn:
-   - Players can easily progress through levels, collecting potions and respawning at the level's start upon facing challenges. The game allows for a smooth and enjoyable gaming experience.
-
-6. Save and Resume Feature:
-   - The option to save the game and choose from unlocked levels later adds flexibility, accommodating players' schedules and enhancing the overall accessibility of the gaming experience.
+1. Mustache as a Dynamic Tool
+2. Lighthearted Storytelling
+3. Imaginative Mustache Artistry: The game encourages players to explore their creative side through mustache-related skills and challenges, providing a novel and entertaining twist to traditional platformers.
 
 # Gameplay
 
-## Game Goals/Objectives
+Players guide Stan Stache through charming different levels, there is an introduction monologue in the beggining and a new carachter interaction for each level.
+
+Players should collect potions.As players progress, they aim to reach the grand finale at Gala Castle. The ultimate objective is to become the celebrated Mustache Maestro.
 
 ## Game Flow
 
+Each level brings a whimsical new setting and fast-paced challenges, blending imaginative landscapes with swift, engaging gameplay. 
+
 ## Mission Structure
+
+Clear and straightforward
 
 # Game Mechanics
 
-## Rules
-
-## Model of the Game Universe
-
-## Physics
-
-## Character Movement
+Wall jumping and omnidirectional jumping to navigate levels. Enemy AI adds challenges
 
 ## Objects and Interactions
 
-## Actions
+Level 1 - "The Stubble Start":
+   -Sparkles
+   -Forest elements
+   -Basic dark fantasy
 
-## Combat
+Level 2 - "Cave":
+   - Cave formations, stalactites, and glowing crystals.
 
-## Screen Flow
+Level 3 - Mystic Mirrors:
+   - Enchanted mirrors
+   - Illuminated runes
+   - Glowing crystals
 
-## Game Options
-
-## Easter Eggs
-
-# Story and Narrative
-
-# Game World
-
-## General Look and Feel
-
-## World 1
-
-# Characters
-
-## NAME
-
-# Levels
-
-## World 1
-
-# Interface
-
-## Visual System
-
-# Game Art
-
-## Art Style
-
-## Main Character
-
-## Level
-
-# Game Audio
-
-## Voices
-
-## Sounds
-
-## Music
+Level 4 - "Gala Castle":
+   - Grand chandeliers
+   - Guests
+   - Enemies for added challenge.
+   - Fireworks for a festive conclusion.
