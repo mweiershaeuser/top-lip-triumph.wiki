@@ -58,9 +58,9 @@ Wall jumping and omnidirectional jumping to navigate levels. Enemy AI adds chall
 ## Objects and Interactions
 
 Level 1 - "The Stubble Start":
-   -Sparkles
-   -Forest elements
-   -Basic dark fantasy
+   - Sparkles
+   - Forest elements
+   - Basic dark fantasy
 
 Level 2 - "Cave":
    - Cave formations, stalactites, and glowing crystals.
