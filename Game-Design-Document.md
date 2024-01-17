@@ -63,7 +63,9 @@ Level 1 - "The Stubble Start":
    - Basic dark fantasy
 
 Level 2 - "Cave":
-   - Cave formations, stalactites, and glowing crystals.
+   - Cave formations
+   - stalactites
+   - glowing crystals.
 
 Level 3 - Mystic Mirrors:
    - Enchanted mirrors
