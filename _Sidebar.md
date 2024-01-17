@@ -18,5 +18,4 @@
   <summary><a href="https://github.com/mweiershaeuser/top-lip-triumph/wiki/Documents">Documents</a></summary>
 
   - [Game Design Document](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Game-Design-Document)
-  - [Art Bible](https://github.com/mweiershaeuser/top-lip-triumph/wiki/Art-Bible)
 </details>
